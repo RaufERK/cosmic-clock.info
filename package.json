@@ -51,6 +51,7 @@
     "vitest": "^4.1.10"
   },
   "overrides": {
+    "cross-spawn": "7.1.2",
     "deepmerge-ts": "^8.0.1",
     "effect": "3.22.5",
     "fast-uri": "^3.1.9",
