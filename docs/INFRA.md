@@ -19,6 +19,7 @@ Alias is **`amster_app`** (underscore).
 | Env | `shared/.env` (`DATABASE_URL`, `AUTH_SECRET`, `ADMIN_LOGINS`, Umami public ids) |
 | PM2 | port **3060**, bind `127.0.0.1` |
 | Site | https://cosmic-clock.info |
+| Production host since 2026-12-20 | Moscow VPS `155.212.174.133`; PostgreSQL 18 on `127.0.0.1:5433`. Amsterdam copy is stopped. |
 
 Deploy: `npm run deploy` (migrate + prune stale users + `scripts/deploy-release.sh`).
 
